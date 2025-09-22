@@ -1,0 +1,5 @@
+{
+  "name": "Tạo ảnh phối cảnh thực tế từ ảnh khối, mô hình 3D (by VTN architect)",
+  "description": "Công cụ AI giúp kiến trúc sư tạo ra hình ảnh phối cảnh chân thực từ các mô hình khối 3D hoặc bản vẽ cơ sở. Tải lên mô hình, chọn phong cách tham chiếu và để AI hiện thực hóa ý tưởng của bạn. (by VTN architect)",
+  "requestFramePermissions": []
+}
